@@ -1,0 +1,2 @@
+This is my githob repositories for the web mapping and Internet GIS courses.
+My name is Purna Saud and I am pursuing my masters in geospatial information science and technology at the university of Wyoming.
